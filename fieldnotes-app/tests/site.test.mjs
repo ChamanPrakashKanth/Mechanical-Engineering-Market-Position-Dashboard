@@ -26,3 +26,13 @@ test('pipe calculator exposes the worked example and points to it from the guide
   assert.match(calculator, /Reset to defaults/);
   assert.match(guide, /Load worked example.*1 mPa·s/);
 });
+
+test('pressure-drop guide prerenders the fixed-flow comparison and calculator links', async () => {
+  const guide = await readFile('dist/guides/pipe-pressure-drop-worked-example.html', 'utf8');
+  const base = process.env.BASE_PATH || '/';
+  assert.match(guide, /154\.321 Pa/);
+  assert.match(guide, /0\.249 W to 0\.246 W/);
+  for (const tool of ['pipe-velocity', 'pump-power']) {
+    assert.ok(guide.includes(`href="${base}tools/${tool}.html"`));
+  }
+});
