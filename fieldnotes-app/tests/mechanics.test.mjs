@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import {axialStress,thermalExpansion,mechanicsTools} from '../src/mechanics.js';
+import {axialStress,thermalExpansion,mechanicsTools,mechanicsGuides} from '../src/mechanics.js';
 import {convert,quantities} from '../src/units.js';
 const near=(a,b,t=1e-9)=>assert.ok(Math.abs(a-b)<t,`${a} != ${b}`);
 test('axial bar example gives 100 MPa and 0.5 mm extension',()=>{const r=axialStress(mechanicsTools[0].defaults);near(r.stress,100);near(r.strain,.0005);near(r.extension,.5);});
@@ -13,3 +13,15 @@ test('unit converter handles pressure, energy, flow and exact inch',()=>{near(co
 test('temperature offsets and absolute zero are handled explicitly',()=>{near(convert('temperature',32,'°F','°C'),0);near(convert('temperature',100,'°C','°F'),212);near(convert('temperature',-459.67,'°F','K'),0);assert.throws(()=>convert('temperature',-1,'K','°C'));});
 test('all unit pairs round-trip and tiny nonzero lengths survive',()=>{for(const [kind,q]of Object.entries(quantities))for(const from of Object.keys(q.units))for(const to of Object.keys(q.units)){const converted=convert(kind,20,from,to);near(convert(kind,converted,to,from),20,1e-7);}assert.ok(convert('length',1e-15,'m','mm')>0);});
 test('converter rejects empty, nonfinite and incompatible units',()=>{for(const value of ['',null,NaN,Infinity])assert.throws(()=>convert('length',value,'m','mm'));assert.throws(()=>convert('length',1,'m','Pa'));assert.throws(()=>convert('length',1e308,'m','mm'));});
+
+test('fixed-end thermal example balances elastic and thermal strain',()=>{
+  const guide=mechanicsGuides.find(g=>g.slug==='thermal-expansion-worked-example');
+  assert.ok(guide.relatedTools.includes('axial-stress'));
+  const thermal=thermalExpansion({length:1000,coefficient:12,initial:20,final:80});
+  const elastic=axialStress({force:-14.4,area:100,length:1000,modulus:200});
+  near(thermal.change,.72);
+  near(elastic.stress,-144);
+  near(elastic.extension,-.72);
+  near(elastic.strain+thermal.strain,0);
+  near(elastic.extension+thermal.change,0);
+});
