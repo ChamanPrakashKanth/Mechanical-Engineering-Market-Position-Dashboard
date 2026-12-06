@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 206" role="img" aria-labelledby="title desc">
+<title id="title">Thermal expansion bar and stationary stop</title>
+<desc id="desc">At 20 degrees Celsius a 1,000 millimetre bar is fixed at its left end. The detail below shows a half-millimetre gap between its right end and the stop. Diagram not to scale.</desc>
+<rect width="520" height="206" rx="12" fill="#101e25"/>
+<g fill="#edf5f1" font-family="system-ui,sans-serif">
+  <text x="22" y="27" font-size="17">Cold geometry at 20 °C (not to scale)</text>
+  <text x="23" y="95" font-size="13">Fixed end</text>
+  <text x="153" y="95" font-size="13">Bar length: 1,000 mm</text>
+  <text x="420" y="95" font-size="13">Stop</text>
+  <text x="22" y="131" font-size="15">Magnified gap</text>
+  <text x="230" y="164" font-size="14" text-anchor="middle">0.50 mm</text>
+  <text x="126" y="190" font-size="13" text-anchor="middle">Bar face</text>
+  <text x="334" y="190" font-size="13" text-anchor="middle">Stop face</text>
+</g>
+<g fill="none" stroke="#c6d8d4" stroke-width="2">
+  <path d="M62 42v35m-12-1 12-9m-12-1 12-9m-12-1 12-9"/>
+  <path d="M166 159h18m-4-4 4 4-4 4m114-4h-18m4-4-4 4 4 4"/>
+</g>
+<path fill="#6bcab0" d="M63 51h312v17H63zm35 92h63v32H98z"/>
+<path fill="#f3bd73" d="M395 43h75v33h-75zm-96 100h72v32h-72z"/>
+</svg>
