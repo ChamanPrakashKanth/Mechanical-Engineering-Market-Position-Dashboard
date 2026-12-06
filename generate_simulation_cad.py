@@ -12,6 +12,17 @@ OUT = ROOT / "assets" / "cad" / "simulation"
 OUT.mkdir(parents=True, exist_ok=True)
 V = App.Vector
 
+# Standalone teaching model; it has its own editable source and STEP download.
+THERMAL_GAP_CARD = """<section class="card" id="thermal-expansion-gap"><h2>Thermal Expansion Gap STEP Model</h2>
+<p><strong>When does the heated bar touch the stop?</strong> At about 61.67 °C in this example. A bar initially at 20 °C grows 0.012 mm per kelvin until it closes the 0.50 mm clearance.</p>
+<img src="../assets/cad/simulation/thermal-expansion-gap.svg" alt="Cold bar, fixed left end and stationary right stop; inset labels the 0.50 mm face gap." width="520" height="206" loading="lazy" style="display:block;max-width:100%;height:auto">
+<p>The STEP contains two separate solids in millimetres: a 1,000 × 10 × 10 mm bar and a centered 20 mm cube stop. The gap is measured between the end faces, not between centers. Use the editable Python source with <code>cadquery-ocp</code> to change the dimensions and regenerate the STEP.</p>
+<div class="actions"><a class="cta" download href="../assets/cad/simulation/thermal-expansion-gap.step">Download thermal gap STEP</a> <a class="cta" download href="../assets/cad/simulation/thermal-expansion-gap.py">Download editable Python source</a></div>
+<h3>Worked benchmark: clearance first, then compression</h3>
+<p>For uniform heating and a constant expansion coefficient of 12 × 10⁻⁶/K, free expansion is αLΔT. At 60 °C it is 0.48 mm, leaving 0.02 mm clear. The gap closes at 20 °C + (0.50 mm ÷ 0.012 mm/K). At 80 °C, free expansion would be 0.72 mm, but the stop limits travel to 0.50 mm. The resulting elastic strain is (0.50 − 0.72)/1,000 = −0.00022. With E = 200 GPa and a 100 mm² section, the ideal axial stress is −44 MPa and the force is −4.4 kN (compression).</p>
+<p>This is a cold geometry model and a separate 1D check, not an FEA result or a design rating. The check assumes the left end is fixed axially, the stop is rigid, and the bar is initially unstressed, linearly elastic and does not buckle. No supports, materials, or contact settings are embedded in the STEP.</p>
+<p>Compare the <a href="../fieldnotes/guides/thermal-expansion-worked-example.html">free and fully restrained cases in Fieldnotes</a>, or see <a href="https://openstax.org/books/university-physics-volume-2/pages/1-3-thermal-expansion">OpenStax on thermal expansion and stress</a>.</p></section>"""
+
 
 def box(length, width, height, x=0, y=0, z=0):
     return Part.makeBox(length, width, height, V(x, y, z))
@@ -157,8 +168,8 @@ def main():
 <style>{css}</style></head><body><header><a class="brand" href="../">MechIntel</a><nav><a href="cad-library.html">CAD Library</a></nav></header>
 <main><p class="eyebrow">CAD · FEA · CFD</p><h1>Simulation Geometry Library</h1>
 <p class="intro">Start with solid geometry for thermal, flow and structural studies. Use STEP for CAD and volume meshing, or STL for surface-based workflows. All dimensions are in millimetres.</p>
-<div class="actions"><a class="cta" download href="../assets/cad/simulation/mechintel-simulation-geometry.zip">Download all models and FreeCAD source</a></div>
-<div class="grid">{"".join(cards)}</div>
+<div class="actions"><a class="cta" download href="../assets/cad/simulation/mechintel-simulation-geometry.zip">Download the STEP/STL simulation pack and FreeCAD source</a></div>
+<div class="grid">{"".join(cards)}{THERMAL_GAP_CARD}</div>
 <section class="card"><h2>Import and set up your study</h2><p>Select millimetres when importing STL. Identify the inlet, outlet, interface or loaded faces in your solver, then assign materials, boundary conditions and mesh controls. Use the engineering references for setup guidance and the official geometry when reproducing published benchmarks.</p>
 <p>Original geometry released under <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0 1.0</a>.</p></section></main></body></html>
 """, encoding="utf-8")
