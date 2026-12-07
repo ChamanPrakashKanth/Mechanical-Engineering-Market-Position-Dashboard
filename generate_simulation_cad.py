@@ -24,6 +24,16 @@ THERMAL_GAP_CARD = """<section class="card" id="thermal-expansion-gap"><h2>Therm
 <p>Compare the <a href="../fieldnotes/guides/thermal-expansion-worked-example.html">free and fully restrained cases in Fieldnotes</a>, or see <a href="https://openstax.org/books/university-physics-volume-2/pages/1-3-thermal-expansion">OpenStax on thermal expansion and stress</a>.</p></section>"""
 
 
+SINE_BAR_CARD = """<section class="card" id="sine-bar-angle-setup"><h2>Sine Bar Angle Setup STEP Model</h2>
+<p><strong>What gauge block height sets 30° on a 100 mm sine bar?</strong> 50.00 mm. The roller-centre spacing is the hypotenuse, so the height difference is <var>h</var> = <var>L</var> sin <var>θ</var> = 100 mm × 0.5. The horizontal projection is about 86.60 mm; it is not <var>L</var>.</p>
+<img src="../assets/cad/simulation/sine-bar-angle-setup.svg" alt="A 30 degree sine bar with 100 mm roller-centre spacing and a 50 mm block raising the right roller." width="440" height="285" loading="lazy" style="display:block;max-width:100%;height:auto">
+<div class="actions"><a class="cta" download href="../assets/cad/simulation/sine-bar-angle-setup.step">Download sine bar STEP</a> <a class="cta" download href="../assets/cad/simulation/sine-bar-angle-setup.py">Download editable Python source</a></div>
+<h3>Worked example: what if the stack is 0.01 mm too tall?</h3>
+<p>Use the inverse relation: <var>θ</var> = arcsin(50.01 mm ÷ 100 mm) ≈ 30.0066°. That is about 24 arcseconds above nominal if block height is the only error. Equal roller diameters make the difference in platform heights equal the difference in roller-centre heights. Real setups must also account for roller spacing and diameter errors, surface flatness, seating and temperature.</p>
+<p>The STEP has four separate solids in millimetres: a bar, two Ø10 mm rollers and one block representing the assembled stack. The reference plate is omitted; the low roller is tangent to the z = 0 plane. Contacts are ideal, with no fasteners or calibration tolerances. Use this model for metrology practice, not as a manufacturing drawing or calibration standard. Edit the angle or spacing with the companion source and <code>cadquery-ocp</code>.</p>
+<p>Continue with the <a href="gate-mechanical-books.html">GATE mechanical manufacturing and metrology material</a> or read the <a href="https://nvlpubs.nist.gov/nistpubs/Legacy/MP/nbsmiscellaneouspub129.pdf#page=151">National Bureau of Standards explanation of sine bars</a>.</p></section>"""
+
+
 def box(length, width, height, x=0, y=0, z=0):
     return Part.makeBox(length, width, height, V(x, y, z))
 
@@ -163,13 +173,13 @@ def main():
     (pages / "simulation-cad-library.html").write_text(f"""<!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>STEP Models for CAD, FEA and CFD | MechIntel</title>
-<meta name="description" content="Download free STEP and STL files for thermal, internal-flow and structural simulation studies.">
+<meta name="description" content="Download free STEP and STL files for thermal, flow and structural studies, plus teaching models for sine bar metrology and thermal clearance.">
 <link rel="canonical" href="https://chamanprakashkanth.github.io/Mechanical-Engineering-Market-Position-Dashboard/engineering-careers/simulation-cad-library.html">
 <style>{css}</style></head><body><header><a class="brand" href="../">MechIntel</a><nav><a href="cad-library.html">CAD Library</a></nav></header>
 <main><p class="eyebrow">CAD · FEA · CFD</p><h1>Simulation Geometry Library</h1>
 <p class="intro">Start with solid geometry for thermal, flow and structural studies. Use STEP for CAD and volume meshing, or STL for surface-based workflows. All dimensions are in millimetres.</p>
 <div class="actions"><a class="cta" download href="../assets/cad/simulation/mechintel-simulation-geometry.zip">Download the STEP/STL simulation pack and FreeCAD source</a></div>
-<div class="grid">{"".join(cards)}{THERMAL_GAP_CARD}</div>
+<div class="grid">{"".join(cards)}{THERMAL_GAP_CARD}{SINE_BAR_CARD}</div>
 <section class="card"><h2>Import and set up your study</h2><p>Select millimetres when importing STL. Identify the inlet, outlet, interface or loaded faces in your solver, then assign materials, boundary conditions and mesh controls. Use the engineering references for setup guidance and the official geometry when reproducing published benchmarks.</p>
 <p>Original geometry released under <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0 1.0</a>.</p></section></main></body></html>
 """, encoding="utf-8")
