@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 280" role="img" aria-labelledby="title desc">
+<title id="title">Section through the simplified M8 bolted joint</title>
+<desc id="desc">A screw passes upward through two six millimetre plates, a plain washer and a hex nut. The screw projects 4.9 millimetres above the nut.</desc>
+<rect width="500" height="280" rx="12" fill="#f8fafc"/>
+<g stroke="#334155" stroke-width="2">
+<path d="M58 190h92v42H58zM210 190h92v42h-92z" fill="#bfdbfe"/>
+<path d="M58 148h92v42H58zM210 148h92v42h-92z" fill="#dbeafe"/>
+<path d="M99 137h50v11H99zM211 137h50v11h-50z" fill="#fbbf24"/>
+<path d="M129 91h21v46h-21zM210 91h21v46h-21z" fill="#fdba74"/>
+<path d="M152 57h56v175h17v37h-90v-37h17z" fill="#94a3b8"/>
+<path d="M180 43v233" stroke="#475569" stroke-dasharray="6 4"/>
+<path d="M210 57h76m-53 34h53m-8-34v34M246 109h70m-51 33h51m-9 27h9m-9 45h9" fill="none"/>
+</g>
+<g fill="#0f172a" font-family="system-ui,sans-serif" font-size="17">
+<text x="298" y="79">4.9 mm protrusion</text>
+<text x="323" y="114">Hex nut</text>
+<text x="323" y="147">Plain washer</text>
+<text x="323" y="175">6 mm plate</text>
+<text x="323" y="220">6 mm plate</text>
+<text x="244" y="257">25 mm under-head length</text>
+</g>
+</svg>
