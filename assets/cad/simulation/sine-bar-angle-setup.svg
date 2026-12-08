@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 285" role="img" aria-labelledby="title desc">
+<title id="title">Sine bar setup at 30 degrees</title>
+<desc id="desc">Equal rollers define a 100 millimetre hypotenuse. The right roller is raised by a 50 millimetre block while the left roller rests on the reference surface.</desc>
+<rect width="440" height="285" rx="12" fill="#f8fafc"/>
+<path d="M30 221H410" stroke="#334155" stroke-width="2"/>
+<rect x="292" y="96" width="40" height="125" fill="#fde68a" stroke="#78350f" stroke-width="2"/>
+<path d="M74 210L333 60L323 43L64 193Z" fill="#bfdbfe" stroke="#1e3a8a" stroke-width="2"/>
+<circle cx="95" cy="208.5" r="12.5" fill="#fff" stroke="#1e3a8a" stroke-width="2"/>
+<circle cx="312" cy="83.5" r="12.5" fill="#fff" stroke="#1e3a8a" stroke-width="2"/>
+<path d="M95 208.5L312 83.5M95 208.5H312V83.5" fill="none" stroke="#475569" stroke-dasharray="5 4" stroke-width="1.5"/>
+<path d="M139 208.5A44 44 0 0 0 133 186.5M345 96H358M345 221H358M352 96V221" fill="none" stroke="#334155" stroke-width="1.5"/>
+<g font-family="system-ui,sans-serif" font-size="15" fill="#0f172a">
+<text x="159" y="115" transform="rotate(-30 159 115)">100 mm centre spacing</text>
+<text x="147" y="199">30°</text>
+<text x="360" y="154">50 mm</text>
+<text x="360" y="173">lift</text>
+<text x="30" y="252">Reference surface</text>
+</g>
+</svg>
