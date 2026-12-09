@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="620" height="250" viewBox="0 0 620 250" role="img" aria-labelledby="title desc">
+<title id="title">Round and relieved locating pins viewed from above</title>
+<desc id="desc">Two views of a coupon with holes on 40.35 mm centers over pins on 40 mm centers. An exaggerated offset shows overlap at a second round pin, and clearance at a diamond-style pin relieved along the pitch axis.</desc>
+<rect width="620" height="250" rx="12" fill="#eef5fd"/>
+<g font-family="sans-serif" fill="#142c48" font-size="16" font-weight="bold">
+<text x="23" y="31">A · Two round pins</text><text x="330" y="31">B · Round + relieved pin</text>
+</g>
+<g stroke="#506d88" fill="#fff" stroke-width="2">
+<rect x="23" y="54" width="267" height="99" rx="8"/><rect x="330" y="54" width="267" height="99" rx="8"/>
+<circle cx="77" cy="104" r="21"/><circle cx="228" cy="104" r="21"/><circle cx="384" cy="104" r="21"/><circle cx="535" cy="104" r="21"/>
+</g>
+<g stroke="#31577e" stroke-dasharray="4 4"><path d="M48 104h207m100 0h207"/></g>
+<g fill="#5b9ace" stroke="#17476c" stroke-width="1.5">
+<circle cx="77" cy="104" r="17"/><circle cx="384" cy="104" r="17"/><path d="M524 87.5a17 17 0 0 1 8 0v33a17 17 0 0 1-8 0z"/>
+</g>
+<circle cx="221" cy="104" r="17" fill="#e88a78" stroke="#7f291c" stroke-width="2"/>
+<g fill="#142c48" font-family="sans-serif" font-size="14">
+<text x="23" y="177">Second pin overlaps coupon.</text><text x="330" y="177">Relief along the pitch axis clears.</text>
+<text x="23" y="206">Pin pitch 40.00 mm · Hole pitch 40.35 mm</text><text x="23" y="230">Sketch not to scale; spacing error exaggerated.</text>
+</g>
+</svg>
