@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="620" height="230" viewBox="0 0 620 230" role="img" aria-labelledby="t d">
+<title id="t">Machine-foot shim stack and residual gap</title>
+<desc id="d">Side section of a machine foot above a base and two slotted shims. A 0.40 millimetre gap minus 0.20 and 0.10 millimetres of shims leaves 0.10 millimetre AIR. Vertical spacing is exaggerated.</desc>
+<rect width="620" height="230" rx="12" fill="#eef4f9"/>
+<g font-family="sans-serif" fill="#172d49">
+<text x="24" y="31" font-size="20" font-weight="bold">Machine-foot shim stack</text>
+<text x="24" y="208" font-size="14">Section schematic · vertical spacing exaggerated · mm</text>
+<rect x="28" y="48" width="236" height="37" rx="3" fill="#28466b"/>
+<text x="39" y="72" fill="#fff" font-size="16">Machine foot (fixed height)</text>
+<rect x="28" y="103" width="236" height="16" fill="#007a68"/>
+<rect x="28" y="119" width="236" height="29" fill="#215b9b"/>
+<rect x="28" y="148" width="236" height="35" rx="3" fill="#28466b"/>
+<text x="39" y="171" fill="#fff" font-size="16">Rigid base</text>
+<g stroke="#172d49" stroke-width="1.5"><path d="M270 94h20 M270 111h20 M270 133h20"/></g>
+<text x="300" y="98" font-size="16">0.10 residual air gap</text><text x="300" y="117" font-size="16">0.10 top shim</text><text x="300" y="139" font-size="16">0.20 bottom shim</text>
+<text x="300" y="171" font-size="16" font-weight="bold">0.40 − (0.20 + 0.10) = 0.10</text>
+</g>
+</svg>
