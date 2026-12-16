@@ -1,0 +1,124 @@
+{
+  "version": "1.0.0",
+  "inferenceDisclaimer": "Deterministic rule-based relevance inferred from verified source text. Rankings exclude company prestige, salary, and social popularity. Always read verified facts and original notices.",
+  "dimensions": [
+    {
+      "id": "technicalComplexity",
+      "label": "Technical Complexity",
+      "maxScore": 15,
+      "description": "Coupled physical, mathematical, hardware-software, or systems-level engineering difficulty.",
+      "signals": [
+        "cuda", "ptx", "cutlass", "cryogenic", "superconducting", "stellarator", "tokamak",
+        "finite element", "cad-as-code", "semi-cryogenic", "microsecond", "real-time",
+        "latency", "3d-printed", "vtol", "aerodynamics", "propulsion", "thermal",
+        "liquid cooling", "photonic", "quantum", "instrumentation", "biogeochemical",
+        "neuro-ai", "biosensor", "hydrogel", "electrochemical", "high-magnetic", "multi-node",
+        "high-voltage", "vacuum", "avionics", "compiler", "kernel", "nonlinear", "simulation"
+      ]
+    },
+    {
+      "id": "researchOriginality",
+      "label": "Research Originality",
+      "maxScore": 15,
+      "description": "First-principles problem framing, non-consensus public goods, or frontier exploration without established playbooks.",
+      "signals": [
+        "first principles", "first-principles", "high-risk", "high-reward", "non-consensus",
+        "misfit", "public good", "public goods", "independent research", "novel",
+        "without established", "previously out of reach", "blue-sky", "breakthrough",
+        "new institutional", "coordinated research", "open-source", "open source",
+        "unbiased", "atomically precise", "fluid intelligence", "generalize", "frontier"
+      ]
+    },
+    {
+      "id": "scientificDepth",
+      "label": "Scientific & Engineering Depth",
+      "maxScore": 15,
+      "description": "Presence of physical, mathematical, experimental, or computational rigor and measurement discipline.",
+      "signals": [
+        "experimental", "characterization", "characterizing", "measurement uncertainty",
+        "traceable", "reproducible", "validation", "benchmark", "mesh convergence",
+        "boundary conditions", "roofline", "theoretical physics", "quantum gravity",
+        "quantum information", "quantum optics", "plasma", "thorium", "connectomics",
+        "synapse", "fluorescence", "directed evolution", "in vivo", "diagnostic",
+        "mrv", "resource estimation", "fault-tolerant", "algorithm", "verification"
+      ]
+    },
+    {
+      "id": "newTechnologyContribution",
+      "label": "New Technology Contribution",
+      "maxScore": 15,
+      "description": "Opportunity to invent, build, or commission new instruments, platforms, or scientific infrastructure.",
+      "signals": [
+        "build", "design", "prototype", "commission", "fabricat", "architect",
+        "next-generation", "open-source modeling", "infrastructure", "platform",
+        "test rig", "launch vehicle", "power plant", "virtual cell", "desalination",
+        "membrane", "biosensor", "accelerator", "detector", "develop", "invent"
+      ]
+    },
+    {
+      "id": "unconventionalAccessibility",
+      "label": "Unconventional & Independent Accessibility",
+      "maxScore": 15,
+      "description": "Explicit evidence of merit-first access for independent researchers, graduates, gap-year builders, or non-PhD candidates.",
+      "signals": [
+        "outside of our traditional networks", "outside traditional networks", "github",
+        "open-source", "innovators of all kinds", "gap year", "pitch us",
+        "what you've built", "built or written", "no phd", "don't need lims",
+        "we'll teach you", "open to independent", "global competition", "proposal",
+        "anyone who is really", "any university", "0-2 years", "0–2 years"
+      ]
+    },
+    {
+      "id": "substantiveResponsibilities",
+      "label": "Substantive Technical Responsibilities",
+      "maxScore": 15,
+      "description": "Concrete technical ownership rather than generic corporate boilerplate.",
+      "signals": [
+        "own", "author", "formulate", "debug", "integrate", "simulate", "test",
+        "verify", "measure", "deliver", "deploy", "calibrate", "automate",
+        "analyze", "model", "write", "ship", "lead", "research", "experiment"
+      ]
+    },
+    {
+      "id": "problemEvidence",
+      "label": "Problem & Source Traceability",
+      "maxScore": 10,
+      "description": "Specific technical problem statement paired with explicit primary-source verification.",
+      "signals": [
+        "payload-to-weight", "critical current", "voltage imaging", "synapse-resolution",
+        "ocean-based carbon", "single-piece 3d-printed", "thorium fuel", "desalination",
+        "flashattention", "h100", "b200", "stellarator", "tokamak", "virtual cell",
+        "arc-agi", "mosaic", "national quantum mission", "molecular monitoring"
+      ]
+    }
+  ],
+  "fluffPenaltyTerms": [
+    "rockstar", "ninja", "10x", "synergy", "thought leader", "influencer", "guru", "hustle"
+  ],
+  "domains": [
+    { "id": "ai_foundational", "label": "AI & Foundational Models" },
+    { "id": "robotics_autonomy", "label": "Robotics & Autonomous Systems" },
+    { "id": "advanced_mechanical", "label": "Advanced Mechanical Engineering" },
+    { "id": "computational_physics", "label": "Computational Physics & Engineering" },
+    { "id": "aerospace_propulsion", "label": "Aerospace & Propulsion" },
+    { "id": "nuclear_fusion_energy", "label": "Nuclear Science & Energy Systems" },
+    { "id": "quantum_engineering", "label": "Quantum Computing & Engineering" },
+    { "id": "materials_semiconductors", "label": "Advanced Materials & Semiconductors" },
+    { "id": "scientific_computing_hpc", "label": "Scientific Computing & HPC" },
+    { "id": "mathematics_fundamental", "label": "Mathematics & Fundamental Research" },
+    { "id": "biomedical_compbio", "label": "Biomedical & Computational Biology" },
+    { "id": "experimental_emerging", "label": "Experimental & Emerging Tech" }
+  ],
+  "sections": [
+    { "id": "all", "label": "All Verified Opportunities", "summary": "Complete verified index sorted by deterministic frontier relevance." },
+    { "id": "hidden_labs", "label": "Hidden Research Laboratories", "summary": "Focused research organizations, independent institutes, and specialized labs overlooked by mainstream job boards." },
+    { "id": "extraordinary_problems", "label": "Extraordinary Engineering Problems", "summary": "Roles and challenges defined by hard physical, computational, or experimental bottlenecks." },
+    { "id": "india_frontier", "label": "Frontier Roles in India", "summary": "Direct scientific and engineering roles, fellowships, and deep-tech labs across India." },
+    { "id": "global_research", "label": "Global Research Opportunities", "summary": "International laboratories, fusion projects, open competitions, and cross-border fellowships." },
+    { "id": "beyond_phd", "label": "Beyond the PhD Requirement", "summary": "Verified opportunities accessible without a PhD credential — evaluated on engineering depth, code, or competitive exams." },
+    { "id": "independent_researchers", "label": "Independent Researcher Opportunities", "summary": "Programs explicitly welcoming outside-network builders, independent teams, open proposals, or gap-year researchers." },
+    { "id": "emerging_orgs", "label": "Emerging Scientific Organizations", "summary": "New-model research studios, FROs, spin-outs, and frontier deep-tech teams." },
+    { "id": "government_research", "label": "Government Research Recruitment", "summary": "Public national laboratories, space agencies, atomic research centres, and government R&D competitions." },
+    { "id": "recently_discovered", "label": "Recently Discovered Opportunities", "summary": "Freshly verified and published notices from the latest discovery cycle." }
+  ]
+}

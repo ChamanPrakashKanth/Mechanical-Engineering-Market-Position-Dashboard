@@ -47,7 +47,12 @@ jobs:
           node --check app.js
           node --check shared/mechintel-core.js
           node --check analytics.js
-          node --test tests/analytics.test.cjs tests/industrial.test.cjs tests/industrial-ui.test.cjs tests/ai-intelligence.test.cjs tests/intelligence-publishing.test.cjs
+          node --check frontier/core.js
+          node --check frontier/app.js
+          node --test tests/analytics.test.cjs tests/industrial.test.cjs tests/industrial-ui.test.cjs tests/ai-intelligence.test.cjs tests/intelligence-publishing.test.cjs tests/frontier.test.cjs
+
+      - name: Refresh Frontier Discovery Engine from permitted public sources
+        run: python3 scripts/frontier_discovery.py --discover --build
 
       - name: Verify local MCP server and agent skill
         run: |
@@ -74,6 +79,7 @@ jobs:
           cp -r ai-intelligence _site/ai-intelligence
           cp -r supply-chain-intelligence _site/supply-chain-intelligence
           cp -r gate-practice-coach _site/gate-practice-coach
+          cp -r frontier _site/frontier
 
       - name: Integrate engineering fieldnotes and sitemap
         run: node fieldnotes-app/scripts/integrate.mjs

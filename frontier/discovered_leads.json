@@ -1,0 +1,129 @@
+{
+  "schemaVersion": 1,
+  "generatedOn": "2026-12-16",
+  "note": "Unreviewed public link leads spotted by automated robots.txt-compliant polling. Leads are never auto-promoted into curated opportunities without fact verification.",
+  "checkedSources": 19,
+  "reachableSources": 19,
+  "leads": [
+    {
+      "title": "Advt No.ISTRAC:02:2026 dated 27.06.2026 - Download Skill Test Admit Card for shortlisted candidates Read More",
+      "organization": "ISRO Careers & Centre Recruitment Notices",
+      "sourceId": "isro_careers",
+      "url": "https://www.isro.gov.in/ISTRACRecruitment4.html",
+      "canonicalUrl": "https://isro.gov.in/ISTRACRecruitment4.html",
+      "spottedOn": "2026-12-16",
+      "status": "unreviewed_lead",
+      "inferredSignalScore": 16
+    },
+    {
+      "title": "Theoretical Physics",
+      "organization": "Raman Research Institute — Positions & Fellowships",
+      "sourceId": "rri_openings",
+      "url": "https://www.rri.res.in/research/theoretical-physics",
+      "canonicalUrl": "https://rri.res.in/research/theoretical-physics",
+      "spottedOn": "2026-12-16",
+      "status": "unreviewed_lead",
+      "inferredSignalScore": 15
+    },
+    {
+      "title": "Screening Test Result",
+      "organization": "Raman Research Institute — Positions & Fellowships",
+      "sourceId": "rri_openings",
+      "url": "https://www.rri.res.in/sites/default/files/other-openings/Advt_23_2026_ST-Result.pdf",
+      "canonicalUrl": "https://rri.res.in/sites/default/files/other-openings/Advt_23_2026_ST-Result.pdf",
+      "spottedOn": "2026-12-16",
+      "status": "unreviewed_lead",
+      "inferredSignalScore": 15
+    },
+    {
+      "title": "Software Development Engineer 2, Model API Platform Bengaluru Full Time On-Site",
+      "organization": "Sarvam AI Careers",
+      "sourceId": "sarvam_careers",
+      "url": "https://www.sarvam.ai/careers/jobs/0371342b-5cb8-487b-9310-4d0eb5b37f47",
+      "canonicalUrl": "https://sarvam.ai/careers/jobs/0371342b-5cb8-487b-9310-4d0eb5b37f47",
+      "spottedOn": "2026-12-16",
+      "status": "unreviewed_lead",
+      "inferredSignalScore": 15
+    },
+    {
+      "title": "Senior Agent Platform Engineer Munich Full time , On-site View ↗ Business Operations Senior Agent Platform Engineer Business Operations Business Operations Munich WHO WE ARE Proxima Fusion is Europe’s fastest-growing fus",
+      "organization": "Proxima Fusion Open Positions",
+      "sourceId": "proxima_fusion",
+      "url": "https://www.proximafusion.com/careers/open-position/senior-agent-platform-engineer-23572dfc",
+      "canonicalUrl": "https://proximafusion.com/careers/open-position/senior-agent-platform-engineer-23572dfc",
+      "spottedOn": "2026-12-16",
+      "status": "unreviewed_lead",
+      "inferredSignalScore": 16
+    },
+    {
+      "title": "Senior Software Engineer (Dev Platform) Munich Full time , On-site View ↗ Dev Platform Senior Software Engineer (Dev Platform) Dev Platform Dev Platform Munich WHO WE ARE Proxima Fusion is Europe’s fastest-growing fusion",
+      "organization": "Proxima Fusion Open Positions",
+      "sourceId": "proxima_fusion",
+      "url": "https://www.proximafusion.com/careers/open-position/senior-software-engineer-dev-platform-5aebfef0",
+      "canonicalUrl": "https://proximafusion.com/careers/open-position/senior-software-engineer-dev-platform-5aebfef0",
+      "spottedOn": "2026-12-16",
+      "status": "unreviewed_lead",
+      "inferredSignalScore": 16
+    },
+    {
+      "title": "Integrated Electronics Engineer Zurich Full time , On-site View ↗ Magnet Engineering Integrated Electronics Engineer Magnet Engineering Magnet Engineering Zurich WHO WE ARE Proxima Fusion is Europe’s fastest-growing fusi",
+      "organization": "Proxima Fusion Open Positions",
+      "sourceId": "proxima_fusion",
+      "url": "https://www.proximafusion.com/careers/open-position/integrated-electronics-engineer-a262be92",
+      "canonicalUrl": "https://proximafusion.com/careers/open-position/integrated-electronics-engineer-a262be92",
+      "spottedOn": "2026-12-16",
+      "status": "unreviewed_lead",
+      "inferredSignalScore": 16
+    },
+    {
+      "title": "Marie-Curie Fellowship Explore new horizons in your research career. This opportunity allows Early-Stage Researchers to secure funding for their PhD while working at the forefront of innovation in Europe. Gain invaluable",
+      "organization": "CERN Careers & Origin Programmes",
+      "sourceId": "cern_careers",
+      "url": "https://careers.cern/programmes/marie-curie-fellowship/",
+      "canonicalUrl": "https://careers.cern/programmes/marie-curie-fellowship",
+      "spottedOn": "2026-12-16",
+      "status": "unreviewed_lead",
+      "inferredSignalScore": 16
+    },
+    {
+      "title": "Post-Career Break Fellowship Reconnect with your career in science or engineering in a world-renowned scientific environment. This fellowship offers flexible full- or part-time opportunities to update your skills in a cu",
+      "organization": "CERN Careers & Origin Programmes",
+      "sourceId": "cern_careers",
+      "url": "https://careers.cern/programmes/post-career-break-fellowship/",
+      "canonicalUrl": "https://careers.cern/programmes/post-career-break-fellowship",
+      "spottedOn": "2026-12-16",
+      "status": "unreviewed_lead",
+      "inferredSignalScore": 16
+    },
+    {
+      "title": "Research Fellowship Boost your career at one of the world’s largest hubs for scientific collaboration. As a CERN research fellow, you will sharpen your skills, work on cutting-edge research, and network with world-leadin",
+      "organization": "CERN Careers & Origin Programmes",
+      "sourceId": "cern_careers",
+      "url": "https://careers.cern/programmes/research-fellowship/",
+      "canonicalUrl": "https://careers.cern/programmes/research-fellowship",
+      "spottedOn": "2026-12-16",
+      "status": "unreviewed_lead",
+      "inferredSignalScore": 19
+    },
+    {
+      "title": "Summer Studentship Join CERN for an unforgettable summer! You’ll work on advanced scientific or technical projects, attend lectures by leading scientists, and immerse yourself in a vibrant international environment. You ",
+      "organization": "CERN Careers & Origin Programmes",
+      "sourceId": "cern_careers",
+      "url": "https://careers.cern/programmes/summer-studentship/",
+      "canonicalUrl": "https://careers.cern/programmes/summer-studentship",
+      "spottedOn": "2026-12-16",
+      "status": "unreviewed_lead",
+      "inferredSignalScore": 16
+    },
+    {
+      "title": "Technical Studentship This is your chance to gain hands-on experience at one of the world’s leading centres for scientific research. Whether you're an aspiring engineer, physicist, or developer, this programme will provi",
+      "organization": "CERN Careers & Origin Programmes",
+      "sourceId": "cern_careers",
+      "url": "https://careers.cern/programmes/technical-studentship/",
+      "canonicalUrl": "https://careers.cern/programmes/technical-studentship",
+      "spottedOn": "2026-12-16",
+      "status": "unreviewed_lead",
+      "inferredSignalScore": 22
+    }
+  ]
+}

@@ -1,6 +1,10 @@
 # MechIntel
 
-> Free, browser-based engineering career assessment and planning tools. Mechanical engineering is covered in depth, with guides for 11 related engineering fields. Scores and benchmark comparisons are deterministic models, not hiring predictions or real applicant data.
+> Free, browser-based engineering career assessment, Frontier Discovery Engine, and planning tools. Mechanical engineering is covered in depth, with guides for 11 related engineering fields. Scores and benchmark comparisons are deterministic models, not hiring predictions or real applicant data.
+
+## Frontier Discovery Engine
+
+- [Frontier Discovery Engine](https://chamanprakashkanth.github.io/Mechanical-Engineering-Market-Position-Dashboard/frontier/): Zero-cost, zero-API scientific intelligence terminal indexing verified frontier technical roles, hidden research laboratories, national science recruitment (BARC, ISRO, RRI, FQCI), Focused Research Organizations, fellowships, and open technical challenges. Strictly separates verified primary-source facts from deterministic 7-dimension rule-based relevance scores. Includes [Methodology & Source Limitations](https://chamanprakashkanth.github.io/Mechanical-Engineering-Market-Position-Dashboard/frontier/methodology.html), [RSS Feed](https://chamanprakashkanth.github.io/Mechanical-Engineering-Market-Position-Dashboard/frontier/feed.xml), and [Raw JSON](https://chamanprakashkanth.github.io/Mechanical-Engineering-Market-Position-Dashboard/frontier/data.json).
 
 ## AI intelligence evidence
 
