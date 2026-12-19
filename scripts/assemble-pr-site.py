@@ -19,6 +19,7 @@ ROOT_FILES = (
 TREE_PATHS = (
     "assets/cad", "assets/gate-books", "answerlens", "industrial",
     "ai-intelligence", "supply-chain-intelligence", "gate-practice-coach",
+    "frontier",
 )
 
 
