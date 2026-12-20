@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 620 280" role="img" aria-labelledby="title desc">
+  <title id="title">Shaft, spacer and split retaining ring</title>
+  <desc id="desc">Simplified section along the shaft axis. The spacer rests against the shoulder. A magnified axial stack shows a 0.50 millimetre gap before the ring and 0.50 millimetre free groove width after it, giving 1.00 millimetre of total spacer travel.</desc>
+  <rect width="620" height="280" rx="16" fill="#f1f5f9"/>
+  <g font-family="system-ui,sans-serif" fill="#172336" font-size="14">
+    <text x="24" y="30" font-weight="700">Axial section · saved STEP position</text>
+    <text x="25" y="65">Shoulder</text><text x="205" y="65">Spacer</text><text x="380" y="65">Split ring</text>
+    <path d="M55 70v16m173-16v18m180-18v24" stroke="#334155" fill="none"/>
+    <path d="M32 89H116v12H396v4H424v-4H508v80H424v-4H396v4H116v12H32z" fill="#475569"/>
+    <path d="M116 85h273v15H116zm0 97h273v15H116z" fill="#0e7490"/>
+    <path d="M396 91h21v14h-21zm0 86h21v14h-21z" fill="#b45309"/>
+    <path d="M18 141h512" stroke="#f8fafc" stroke-dasharray="5 4"/>
+    <text x="24" y="223" font-weight="700">Axial stack detail · enlarged, not to scale</text>
+    <path d="M25 235h88v17H25z" fill="#0e7490"/>
+    <path d="M225 235h90v17h-90z" fill="#b45309"/>
+    <path d="M427 234v20" stroke="#475569" stroke-width="4"/>
+    <path d="M115 244h108m94 0h108" stroke="#334155" stroke-dasharray="4 3" stroke-width="2"/>
+    <text x="136" y="269">0.50 mm</text><text x="336" y="269">0.50 mm</text><text x="451" y="250">Groove wall</text>
+  </g>
+</svg>
