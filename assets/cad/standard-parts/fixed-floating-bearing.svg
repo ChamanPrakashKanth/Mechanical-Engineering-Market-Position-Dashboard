@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="260" viewBox="0 0 640 260" role="img" aria-labelledby="title desc">
+<title id="title">Locating and floating bearing supports</title>
+<desc id="desc">The left sleeve is axially captured. At right the sleeve can move 0.50 mm in either direction; 0.1152 mm motion to the right leaves 0.3848 mm.</desc>
+<rect width="640" height="260" rx="12" fill="#112321"/>
+<g fill="#e9f5ef" font-family="system-ui,sans-serif" text-anchor="middle">
+<text x="155" y="37" font-size="21">Locating support</text>
+<text x="480" y="37" font-size="21">Floating support</text>
+<text x="320" y="204" font-size="19">120 mm between support centers</text>
+<text x="320" y="238" font-size="17">Axial gaps exaggerated · Cold section not to scale</text>
+</g>
+<path d="M89 66H222V104H197V89H113V104H89ZM89 138H113V153H197V138H222V176H89ZM403 66H553V104H529V89H431V104H403ZM403 138H431V153H529V138H553V176H403Z" fill="#597b71"/>
+<path d="M113 89H197V108H113ZM113 134H197V153H113ZM446 89H513V108H446ZM446 134H513V153H446Z" fill="#f6c76e"/>
+<rect x="52" y="108" width="535" height="26" fill="#82c6eb" rx="3"/>
+<path d="M471 121h33m-8-7 8 7-8 7" fill="none" stroke="#112321" stroke-width="3"/>
+<path d="M155 52v137m325-137v137" stroke="#fff" stroke-dasharray="4 4" opacity=".7"/>
+</svg>
