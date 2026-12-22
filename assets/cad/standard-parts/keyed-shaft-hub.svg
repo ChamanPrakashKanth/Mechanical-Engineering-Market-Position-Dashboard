@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="300" viewBox="0 0 640 300" role="img" aria-labelledby="t d">
+<title id="t">Keyed shaft and hub clearance section</title>
+<desc id="d">A cross section of a 20 mm shaft, 44 mm outer-diameter hub and 6 by 6 mm key. The enlarged key section shows a nominal 0.30 mm gap above the key and 0.10 mm at each side.</desc>
+<rect width="640" height="300" rx="12" fill="#112321"/>
+<g font-family="system-ui,sans-serif" fill="#eff7f3" text-anchor="middle">
+<text x="160" y="34" font-size="21">Assembled section</text>
+<text x="465" y="34" font-size="21">Keyway detail</text>
+<text x="160" y="268" font-size="17">Ø20 shaft · Ø44 hub</text>
+<text x="465" y="268" font-size="16">Gaps exaggerated · not to scale</text>
+</g>
+<circle cx="160" cy="150" r="88" fill="#597b71"/>
+<circle cx="160" cy="150" r="40.2" fill="#112321"/>
+<rect x="147.6" y="98.8" width="24.8" height="19.2" fill="#112321"/>
+<circle cx="160" cy="150" r="40" fill="#82c6eb"/>
+<rect x="147.6" y="105" width="24.8" height="19" fill="#112321"/>
+<rect x="148" y="100" width="24" height="24" fill="#f6c76e"/>
+<g fill="#597b71"><path d="M344 61H588V132H517V88H413V132H344Z"/></g>
+<g fill="#82c6eb"><path d="M344 141H413V216H517V141H588V242H344Z"/></g>
+<rect x="425" y="105" width="80" height="111" fill="#f6c76e"/>
+<g stroke="#eff7f3" stroke-width="1.5" fill="none"><path d="M466 104V89M460 94l6-5 6 5M460 99l6 5 6-5"/><path d="M414 170H424M418 165l-4 5 4 5M420 165l4 5-4 5"/><path d="M506 170H516M510 165l-4 5 4 5M512 165l4 5-4 5"/></g>
+<g font-family="system-ui,sans-serif" text-anchor="middle" font-size="14">
+<text x="465" y="79" fill="#eff7f3">0.30 mm top</text>
+<text x="465" y="160" fill="#112321" font-size="18">6 × 6 mm</text>
+<text x="375" y="156" fill="#112321">0.10 mm</text>
+<text x="557" y="156" fill="#112321">0.10 mm</text>
+</g>
+</svg>
