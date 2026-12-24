@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="280" viewBox="0 0 640 280" role="img" aria-labelledby="title desc">
+<title id="title">Section through a piloted flange pair</title><desc id="desc">A male flange has an annular pilot entering a recess in a female flange. The faces meet, with 0.10 mm nominal radial clearance and 0.50 mm clearance at the recess bottom. Gaps exaggerated for legibility.</desc>
+<rect width="640" height="280" fill="#f8fafc" rx="10"/>
+<g font-family="system-ui,sans-serif" fill="#172554" font-size="14">
+<text x="20" y="25" font-weight="bold">Piloted flange pair · axial section (schematic)</text>
+<text x="20" y="45">Gaps exaggerated · all dimensions in mm</text>
+<g stroke="#1e3a8a" stroke-width="2" stroke-linejoin="round">
+<path d="M100 160H225V126H260V205H100Z M380 205V126H415V160H540V205Z" fill="#93c5fd"/>
+<path d="M100 100H260V113H218V160H100Z M540 100H380V113H422V160H540Z" fill="#fbbf24"/>
+</g>
+<path d="M320 69V231" stroke="#475569" stroke-dasharray="6 5"/>
+<g stroke="#334155" stroke-dasharray="4 3" fill="none"><path d="M166 100V205M208 100V205M432 100V205M474 100V205"/></g>
+<g fill="#172554">
+<text x="20" y="83">Female flange</text><path d="M133 80L145 112" stroke="#172554" fill="none"/>
+<text x="20" y="234">Male flange</text><path d="M122 230L145 191" stroke="#172554" fill="none"/>
+<text x="278" y="96">Ø12 bore</text>
+<text x="20" y="260">Ø60 flanges · four Ø6.6 holes on Ø40 bolt circle (two shown)</text>
+<text x="375" y="70">0.50 pocket-bottom gap</text><path d="M400 74L399 119" stroke="#172554" fill="none"/>
+<text x="434" y="139">0.10 radial</text><path d="M431 142L419 144" stroke="#172554" fill="none"/>
+<text x="430" y="181">Faces meet</text><path d="M460 170L460 160" stroke="#172554" fill="none"/>
+</g></g></svg>
