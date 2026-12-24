@@ -12,6 +12,7 @@ DETAILS = {
     "shaft-retaining-ring": ("Shaft assemblies", "Ø20 mm shaft; 1.00 mm nominal axial play"),
     "fixed-floating-bearing": ("Bearing arrangements", "Ø20 mm shaft; 120 mm support span"),
     "keyed-shaft-hub": ("Shaft assemblies", "Ø20 mm shaft; 6 × 6 mm key"),
+    "two-piece-shaft-collar": ("Shaft assemblies", "Ø20 mm shaft; 1.00 mm split"),
 }
 GROUPS = ["Fasteners", "Shaft assemblies", "Bearing arrangements", "Fixtures", "Other assemblies"]
 ASSET = re.compile(r"^\.\./assets/cad/standard-parts/[a-z0-9-]+\.(step|py|svg)$")
