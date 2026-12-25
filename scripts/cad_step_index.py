@@ -14,6 +14,7 @@ DETAILS = {
     "keyed-shaft-hub": ("Shaft assemblies", "Ø20 mm shaft; 6 × 6 mm key"),
     "two-piece-shaft-collar": ("Shaft assemblies", "Ø20 mm shaft; 1.00 mm split"),
     "piloted-flange-pair": ("Shaft assemblies", "Ø60 mm flange; Ø20 mm pilot"),
+    "slotted-mount-travel": ("Fixtures", "Ø8 mm shank; 20.60 mm centered travel"),
 }
 GROUPS = ["Fasteners", "Shaft assemblies", "Bearing arrangements", "Fixtures", "Other assemblies"]
 ASSET = re.compile(r"^\.\./assets/cad/standard-parts/[a-z0-9-]+\.(step|py|svg)$")
