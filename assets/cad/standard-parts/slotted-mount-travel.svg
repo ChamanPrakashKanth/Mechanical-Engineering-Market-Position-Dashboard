@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="320" viewBox="0 0 640 320" role="img" aria-labelledby="title desc">
+<title id="title">Slotted mount travel, top view</title><desc id="desc">A centered eight millimetre shank in a 28.60 millimetre long by 8.60 millimetre wide obround slot. Along the centerline its nominal travel is 20.60 millimetres; transverse center clearance is plus or minus 0.30 millimetres. Dashed shank outlines show the travel endpoints.</desc>
+<rect width="640" height="320" rx="10" fill="#f8fafc"/>
+<g font-family="system-ui,sans-serif" fill="#172554" font-size="14">
+<text x="20" y="25" font-weight="bold">Slotted mounting plate · top view (mm)</text>
+<rect x="110" y="60" width="420" height="210" rx="2" fill="#bfdbfe" stroke="#1e3a8a" stroke-width="2"/>
+<rect x="219.9" y="134.9" width="200.2" height="60.2" rx="30.1" fill="#fff" stroke="#1e3a8a" stroke-width="2"/>
+<path d="M205 165H435" stroke="#475569" stroke-dasharray="5 4"/>
+<g fill="none" stroke="#b45309" stroke-dasharray="5 3" stroke-width="2"><circle cx="247.9" cy="165" r="28"/><circle cx="392.1" cy="165" r="28"/><circle cx="320" cy="165" r="56"/></g>
+<circle cx="320" cy="165" r="28" fill="#fbbf24" stroke="#92400e" stroke-width="2"/>
+<text x="20" y="49">60 × 30 plate · thickness 6</text>
+<text x="435" y="137">Ø8 shank</text><path d="M430 140L345 153" stroke="#172554" fill="none"/>
+<text x="435" y="216">Ø16 washer</text><path d="M430 212L370 190" stroke="#172554" fill="none"/>
+<g stroke="#1e3a8a" fill="none"><path d="M219.9 128V105H420.1V128 M219.9 100v10M420.1 100v10"/><path d="M247.9 197V239H392.1V197 M247.9 234v10M392.1 234v10"/></g>
+<text x="262" y="99">28.60 slot length</text>
+<text x="255" y="257">20.60 travel</text>
+<text x="20" y="294">Slot width 8.60; centered transverse allowance ±0.30.</text>
+<text x="20" y="312" font-size="12">Outline positions are ideal rigid geometry, not a toleranced or load-rated joint.</text>
+</g></svg>
