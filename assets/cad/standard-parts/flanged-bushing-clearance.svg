@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="320" viewBox="0 0 640 320" role="img" aria-labelledby="title desc">
+<title id="title">Flanged bushing and shaft: two independent nominal radial clearances</title>
+<desc id="desc">Axial sectional schematic with a dark blue housing, green flanged sleeve and amber shaft. Exaggerated gaps illustrate 0.05 mm radial allowance between sleeve and housing, and 0.10 mm between shaft and sleeve. Translation only; not to scale.</desc>
+<rect width="640" height="320" rx="14" fill="#10222a"/>
+<g font-family="system-ui,sans-serif" font-size="15" fill="#f4f7f8">
+<text x="24" y="29" font-size="20" font-weight="bold">Flanged bushing clearance stack</text>
+<text x="24" y="51" font-size="13">Axial section · gaps exaggerated · millimetres</text>
+<!-- shaft on z axis, housing and sleeve symmetric -->
+<rect x="68" y="136" width="385" height="48" rx="2" fill="#f1b651" stroke="#ffe4ab"/>
+<path d="M135 89 H350 V125 H135 Z M135 195 H350 V231 H135 Z M350 70 H389 V125 H350 Z M350 195 H389 V250 H350 Z" fill="#47af92" stroke="#b7efdf" stroke-width="1.5"/>
+<path d="M135 65 H350 V81 H135 Z M135 239 H350 V255 H135 Z" fill="#486c9b" stroke="#adc8e9" stroke-width="1.5"/>
+<path d="M40 160 H478" stroke="#e7edf0" stroke-dasharray="6 5" opacity=".65"/>
+<path d="M265 83 V70 H476" fill="none" stroke="#adc8e9" stroke-width="1.5"/>
+<text x="483" y="73" font-size="13">Housing Ø20.10 bore</text>
+<path d="M295 93 L468 104" fill="none" stroke="#b7efdf" stroke-width="1.5"/>
+<text x="474" y="108" font-size="13">Sleeve Ø20.00 OD</text>
+<text x="474" y="128" font-size="13" fill="#b7efdf">Ø12.20 bore</text>
+<path d="M430 161 H468" fill="none" stroke="#ffe4ab" stroke-width="1.5"/>
+<text x="474" y="165" font-size="13">Ø12.00 shaft</text>
+<path d="M208 83 V88 M204 83 H212 M204 88 H212" stroke="#fff" stroke-width="2"/>
+<path d="M208 126 V135 M204 126 H212 M204 135 H212" stroke="#fff" stroke-width="2"/>
+<text x="25" y="282" fill="#adc8e9">Housing → sleeve: 0.05 mm</text>
+<text x="325" y="282" fill="#ffe4ab">Sleeve → shaft: 0.10 mm</text>
+<text x="25" y="304" font-size="13">Max aligned rigid centre offset: 0.15 mm (not an installed bearing fit).</text>
+</g></svg>
