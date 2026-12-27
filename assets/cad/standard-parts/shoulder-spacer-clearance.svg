@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 320" role="img" aria-labelledby="title desc">
+<title id="title">Shaft shoulder and chamfered spacer clearance</title>
+<desc id="desc">Shaft radius steps from ten to six millimetres through a one millimetre long conical transition. Spacer has a 7.3 millimetre radius at the shoulder face tapering to 6.1 millimetres at 1.2 millimetres from face. A straight bore would intersect the transition.</desc>
+<rect width="640" height="320" fill="#f8fafc"/>
+<g font-family="Arial,sans-serif" font-size="13" fill="#172b4d">
+<text x="20" y="24" font-size="16" font-weight="bold">Axial section: shoulder seating and corner relief</text>
+<text x="20" y="43">Millimetres · schematic, gaps enlarged in detail</text>
+<!-- shaft, z=-8..20, radial scale 6 px/mm -->
+<path d="M56 72 H104 V90 L110 96 H224 V168 H110 L104 174 V192 H56 Z" fill="#93c5fd" stroke="#1d4ed8" stroke-width="1.5"/>
+<!-- spacer outer radius 9, straight bore 6.1 and tapered face -->
+<path d="M104 78 H164 V95.4 H111.2 L104 88.2 Z M104 186 H164 V168.6 H111.2 L104 175.8 Z" fill="#fbbf24" stroke="#9a6700" stroke-width="1.4"/>
+<path d="M42 132 H237" stroke="#64748b" stroke-dasharray="6 4"/>
+<text x="54" y="211">Ø20 shoulder</text><text x="167" y="211">Ø12 journal</text>
+<text x="111" y="65">Ø18 spacer</text>
+<path d="M105 88 L250 72" stroke="#334155" stroke-width="1.3" fill="none"/>
+<circle cx="104" cy="88" r="3" fill="#334155"/>
+<!-- enlarged upper corner section, x proportional to axial position -->
+<rect x="252" y="56" width="368" height="166" rx="6" fill="#fff" stroke="#94a3b8"/>
+<text x="265" y="75" font-weight="bold">Corner detail (upper half)</text>
+<path d="M272 95 H344 V120 L394 164 H585 V203 H272 Z" fill="#93c5fd" stroke="#1d4ed8" stroke-width="1.5"/>
+<path d="M344 86 H585 V154 H404 L344 104 Z" fill="#fbbf24" stroke="#9a6700" stroke-width="1.4"/>
+<path d="M344 154 H404" stroke="#dc2626" stroke-width="2" stroke-dasharray="5 3"/>
+<text x="408" y="101">Relieved spacer</text><text x="422" y="146" font-size="11">straight bore r = 6.1</text>
+<text x="418" y="188">shaft r = 6</text>
+<text x="265" y="239" fill="#b91c1c">Dashed red: straight bore would overlap transition</text>
+<g transform="translate(20 256)"><rect width="14" height="12" fill="#93c5fd" stroke="#1d4ed8"/><text x="21" y="11">Shaft</text><rect x="95" width="14" height="12" fill="#fbbf24" stroke="#9a6700"/><text x="116" y="11">Spacer</text></g>
+<text x="20" y="291">Shoulder transition 1.00 mm · relief 1.20 mm × 1.20 mm · nominal radial gap 0.10 mm</text>
+<text x="20" y="309" font-size="11">Rigid centered geometry only; no stress, fit class or load rating implied.</text>
+</g></svg>
