@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="320" viewBox="0 0 640 320" role="img" aria-labelledby="title desc">
+<title id="title">Cylindrical workpiece seated on a 90-degree V-block</title>
+<desc id="desc">Nominal front section. A 20 mm diameter rod touches both inclined faces of a V-block. Its centre is 14.142 mm above the V apex; increasing diameter by 0.20 mm raises the centre 0.141 mm.</desc>
+<rect width="640" height="320" rx="14" fill="#111e24"/>
+<g font-family="system-ui,sans-serif" fill="#ecf6ef" font-size="14">
+<text x="25" y="28" font-weight="bold" font-size="18">90° V-block · front section</text>
+<text x="25" y="48" fill="#9eb7b1">Nominal dimensions in mm · ideal tangency</text>
+<path d="M50 250H300V100H275L175 200L75 100H50Z" fill="#29555e" stroke="#a3cbd1" stroke-width="2"/>
+<circle cx="175" cy="129.2893" r="50" fill="#b9c6d1" stroke="#eaf4ff" stroke-width="2"/>
+<path d="M167 129.289H183M175 121.289V137.289" stroke="#253844" stroke-width="2"/>
+<path d="M175 129.289L139.645 164.645M175 129.289L210.355 164.645" stroke="#263a43" stroke-dasharray="4 3" stroke-width="1.6"/>
+<circle cx="139.645" cy="164.645" r="4" fill="#fdbb73"/><circle cx="210.355" cy="164.645" r="4" fill="#fdbb73"/>
+<path d="M175 129.289H320M175 200H320M308 129.289V200M303 129.289H313M303 200H313" stroke="#fdbb73" fill="none" stroke-width="1.5"/>
+<text x="326" y="159" fill="#fdbb73">14.142</text>
+<text x="326" y="177" fill="#fdbb73">to apex</text>
+<path d="M160.858 185.858A20 20 0 0 1 189.142 185.858" stroke="#fdbb73" stroke-width="1.5" fill="none"/>
+<text x="190" y="184" fill="#fdbb73">90°</text>
+<text x="150" y="114" fill="#253844" font-weight="bold">Ø20</text>
+<path d="M50 268H300M50 263V273M300 263V273" stroke="#a3cbd1" stroke-width="1.5"/>
+<text x="166" y="287">50</text>
+<text x="23" y="305" fill="#9eb7b1">Rod extends 5 mm beyond each end of block.</text>
+<rect x="392" y="67" width="227" height="215" rx="10" fill="#20343b" stroke="#52777c"/>
+<text x="406" y="91" font-weight="bold">Centre height</text>
+<text x="406" y="117">h = (D/2) / sin(45°)</text>
+<text x="406" y="140">= D/√2</text>
+<text x="406" y="164">D = 20.00 → h = 14.142</text>
+<path d="M406 180H605" stroke="#52777c"/>
+<text x="406" y="204">D = 20.20 → h = 14.284</text>
+<text x="406" y="230" fill="#fdbb73" font-weight="bold">Δh = 0.141 mm</text>
+<text x="406" y="254" font-size="12" fill="#b8cdcb">No clamp or load rating.</text>
+</g>
+</svg>
