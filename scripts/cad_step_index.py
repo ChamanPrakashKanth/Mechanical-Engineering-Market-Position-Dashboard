@@ -16,6 +16,7 @@ DETAILS = {
     "piloted-flange-pair": ("Shaft assemblies", "Ø60 mm flange; Ø20 mm pilot"),
     "flanged-bushing-clearance": ("Bearing arrangements", "Ø12 mm shaft; 0.15 mm nominal aligned centre offset"),
     "shoulder-spacer-clearance": ("Shaft assemblies", "Ø12 mm journal; 1.20 mm chamfer relief"),
+    "v-block-centre-height": ("Fixtures", "90° V; Ø20 mm workpiece; 14.142 mm centre height"),
     "slotted-mount-travel": ("Fixtures", "Ø8 mm shank; 20.60 mm centered travel"),
 }
 GROUPS = ["Fasteners", "Shaft assemblies", "Bearing arrangements", "Fixtures", "Other assemblies"]
