@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="320" viewBox="0 0 640 320" role="img" aria-labelledby="title desc">
+<title id="title">Gauge block stack: 26.300 mm nominal height</title>
+<desc id="desc">Three aligned rectangular gauge-block models shown from the front: 20 mm, 5 mm and 1.3 mm. Two contacting faces, no gaps or overlap. The nominal height is their sum; calibration and wringing effects are not modelled.</desc>
+<defs><marker id="arrow" markerWidth="7" markerHeight="7" refX="4" refY="3" orient="auto-start-reverse"><path d="M0 0L6 3L0 6Z" fill="#263b51"/></marker></defs>
+<rect width="640" height="320" rx="12" fill="#f5f8fb"/>
+<g font-family="Arial,sans-serif" fill="#152d42">
+<text x="24" y="32" font-size="19" font-weight="bold">Gauge block stack · nominal geometry</text>
+<path d="M52 275H330" stroke="#40586c" stroke-width="2"/>
+<rect x="90" y="115" width="240" height="160" fill="#b6d4ec" stroke="#263b51" stroke-width="1.5"/>
+<rect x="90" y="75" width="240" height="40" fill="#92bea9" stroke="#263b51" stroke-width="1.5"/>
+<rect x="90" y="64.6" width="240" height="10.4" fill="#efc17b" stroke="#263b51" stroke-width="1.5"/>
+<text x="210" y="199" font-size="21" text-anchor="middle">20.00 mm</text>
+<text x="210" y="101" font-size="17" text-anchor="middle">5.00 mm</text>
+<path d="M331 70H375L390 59" stroke="#263b51" fill="none"/>
+<text x="395" y="63" font-size="16">1.30 mm</text>
+<path d="M82 64.6H42M82 275H42" stroke="#263b51"/>
+<path d="M48 65V275" stroke="#263b51" marker-start="url(#arrow)" marker-end="url(#arrow)"/>
+<text x="32" y="170" font-size="16" transform="rotate(-90 32 170)" text-anchor="middle">26.300 mm</text>
+<text x="376" y="122" font-size="18" font-weight="bold">Nominal sum</text>
+<text x="376" y="151" font-size="16">20 + 5 + 1.3 = 26.3 mm</text>
+<text x="376" y="194" font-size="15">Three separate solids</text>
+<text x="376" y="218" font-size="15">30 × 9 mm common faces</text>
+<text x="376" y="242" font-size="15">Zero nominal gap</text>
+<text x="24" y="306" font-size="13">Educational geometry only · not a calibrated measurement standard.</text>
+</g></svg>
