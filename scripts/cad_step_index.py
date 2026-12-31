@@ -16,6 +16,7 @@ DETAILS = {
     "piloted-flange-pair": ("Shaft assemblies", "Ø60 mm flange; Ø20 mm pilot"),
     "flanged-bushing-clearance": ("Bearing arrangements", "Ø12 mm shaft; 0.15 mm nominal aligned centre offset"),
     "shoulder-spacer-clearance": ("Shaft assemblies", "Ø12 mm journal; 1.20 mm chamfer relief"),
+    "counterbore-head-clearance": ("Fasteners", "Ø6 mm shank; 0.50 mm nominal head recess"),
     "eccentric-cam-follower": ("Other assemblies", "Ø40 mm disk; 4 mm eccentricity; 8 mm ideal stroke"),
     "gauge-block-stack": ("Fixtures", "20 + 5 + 1.3 mm; 26.300 mm nominal stack"),
     "v-block-centre-height": ("Fixtures", "90° V; Ø20 mm workpiece; 14.142 mm centre height"),
