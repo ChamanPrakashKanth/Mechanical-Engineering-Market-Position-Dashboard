@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="320" viewBox="0 0 640 320" role="img" aria-labelledby="title desc">
+<title id="title">Recessed head and counterbored plate, section and top view</title>
+<desc id="desc">An 8 mm plate has a 5.5 mm deep cylindrical recess for a 5 mm tall head. The top of the seated head is 0.5 mm below the plate surface. A 6 mm shank in a 6.6 mm hole allows 0.30 mm centred radial clearance; its 12 mm head in a 12.8 mm recess allows 0.40 mm.</desc>
+<defs><marker id="arrow" markerWidth="7" markerHeight="7" refX="4" refY="3" orient="auto-start-reverse"><path d="M0 0L6 3L0 6Z" fill="#263b51"/></marker></defs>
+<rect width="640" height="320" rx="12" fill="#f5f8fb"/>
+<g fill="#152d42" font-family="Arial,sans-serif">
+<text x="22" y="27" font-size="19" font-weight="bold">Counterbore · seated cylindrical head · nominal</text>
+<text x="22" y="53" font-size="14">Section through centre (gaps to scale)</text>
+<g stroke="#263b51" stroke-width="1.5" stroke-linejoin="round">
+<!-- 8 px/mm; top y=88, seat y=132; bottom y=152 -->
+<!-- Correct symmetric plate profile, recess half-width 51.2, through half-width 26.4, centre x=174 -->
+<path d="M30 88H122.8V132H147.6V152H30Z M225.2 88H318V152H200.4V132H225.2Z" fill="#a9cbe5"/>
+<path d="M126 92H222V132H198V212H150V132H126Z" fill="#eac17d"/>
+<path d="M174 75V230" stroke-dasharray="5 4" fill="none"/>
+<path d="M30 88H13M30 152H13M19 88V152M225.2 88H337M225.2 132H337M330 88V132" fill="none"/>
+<path d="M19 88V152M330 88V132" fill="none" marker-start="url(#arrow)" marker-end="url(#arrow)"/>
+<path d="M222 92L253 69H307" fill="none" stroke="#b54e36"/>
+<path d="M222 132L259 180H310" fill="none" stroke="#b54e36"/>
+<rect x="392" y="73" width="216" height="144" rx="3" fill="#a9cbe5"/>
+<circle cx="500" cy="145" r="38.4" fill="#f5f8fb"/>
+<circle cx="500" cy="145" r="36" fill="#eac17d"/>
+<circle cx="500" cy="145" r="19.8" fill="none" stroke-dasharray="5 4"/>
+<circle cx="500" cy="145" r="18" fill="none" stroke-dasharray="2 4"/>
+<path d="M500 145H538.4M500 145V106.6" fill="none"/>
+</g>
+<g font-size="13"><text x="4" y="172">8 mm plate</text><text x="270" y="63" fill="#a43d2e">0.50 mm recess</text><text x="337" y="110">5.5</text><text x="337" y="125">mm</text><text x="239" y="197">Seat shoulder</text><text x="388" y="53">Top view (hidden shank dashed)</text><text x="388" y="245">Head Ø12 / recess Ø12.8 mm</text><text x="388" y="263">Shank Ø6 / hole Ø6.6 mm</text><text x="22" y="254">Head height 5 mm; shank length 10 mm</text><text x="22" y="276">Radial clearances: shank 0.30 mm, head 0.40 mm</text><text x="22" y="302" font-size="12">Simplified unthreaded proxy; no material, preload, thread, tool access or load rating.</text></g></g></svg>
