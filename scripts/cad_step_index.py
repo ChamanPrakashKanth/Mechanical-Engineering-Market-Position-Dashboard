@@ -6,6 +6,7 @@ import re
 
 # Summary dimensions are nominal model dimensions, not standardized fits.
 DETAILS = {
+    "go-no-go-plug-gauge": ("Fixtures", "Ø10.00 / Ø10.30 mm plugs; three nominal bores"),
     "three-point-support-plane": ("Fixtures", "Three Ø6 × 8 mm pads; 0.30 mm fourth-pad gap"),
     "m8-joint": ("Fasteners", "M8 × 25; 12 mm plate grip"),
     "locating-pin-fixture": ("Fixtures", "Ø10 mm pin; 40 mm nominal pitch"),

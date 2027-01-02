@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="320" viewBox="0 0 640 320" role="img" aria-labelledby="title desc">
+<title id="title">GO and NO-GO plug gauge nominal hole comparison</title>
+<desc id="desc">Three separate ring specimens have bore diameters 9.80, 10.10 and 10.40 millimetres. Two plug diameters 10.00 and 10.30 millimetres give blocked and blocked, passes and blocked, and passes and passes respectively for coaxial insertion.</desc>
+<rect width="640" height="320" rx="12" fill="#f8fafc"/>
+<g font-family="Arial,sans-serif" fill="#172b42" text-anchor="middle">
+<text x="320" y="24" font-size="18" font-weight="bold">GO / NO-GO nominal plug-gauge comparison</text>
+<text x="320" y="44" font-size="12">Top views, schematic; clearance differences exaggerated</text>
+<g stroke="#334155" stroke-width="2" fill="#cbd5e1">
+<circle cx="108" cy="103" r="42"/><circle cx="320" cy="103" r="42"/><circle cx="532" cy="103" r="42"/>
+</g>
+<g stroke="#334155" stroke-width="2" fill="#f8fafc">
+<circle cx="108" cy="103" r="18"/><circle cx="320" cy="103" r="22"/><circle cx="532" cy="103" r="26"/>
+</g>
+<g font-size="15" font-weight="bold">
+<text x="108" y="159">Ø9.80 mm</text><text x="320" y="159">Ø10.10 mm</text><text x="532" y="159">Ø10.40 mm</text>
+</g>
+<g font-size="13">
+<text x="108" y="179">GO: blocked</text><text x="108" y="197">NO-GO: blocked</text>
+<text x="320" y="179">GO: passes</text><text x="320" y="197">NO-GO: blocked</text>
+<text x="532" y="179">GO: passes</text><text x="532" y="197">NO-GO: passes</text>
+</g>
+<path d="M20 211 H620" stroke="#94a3b8"/>
+<circle cx="170" cy="251" r="20" fill="#0f766e" stroke="#134e4a" stroke-width="2"/>
+<circle cx="470" cy="251" r="24" fill="#b45309" stroke="#78350f" stroke-width="2"/>
+<g font-size="14" font-weight="bold">
+<text x="170" y="287">GO plug Ø10.00 mm</text><text x="470" y="287">NO-GO plug Ø10.30 mm</text>
+</g>
+<text x="320" y="307" font-size="11">Five separate solids in the exported STEP; illustrative only, not calibrated gauges.</text>
+</g></svg>
