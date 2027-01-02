@@ -6,6 +6,7 @@ import re
 
 # Summary dimensions are nominal model dimensions, not standardized fits.
 DETAILS = {
+    "three-point-support-plane": ("Fixtures", "Three Ø6 × 8 mm pads; 0.30 mm fourth-pad gap"),
     "m8-joint": ("Fasteners", "M8 × 25; 12 mm plate grip"),
     "locating-pin-fixture": ("Fixtures", "Ø10 mm pin; 40 mm nominal pitch"),
     "machine-foot-shim-stack": ("Fixtures", "0.20 + 0.10 mm shims; 0.40 mm gap"),
